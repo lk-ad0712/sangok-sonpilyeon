@@ -1,0 +1,55 @@
+/* 손필연 대표님용 산곡역 복제본 전용 추가 스타일 (원본 CSS는 그대로 두고 이 파일만 추가) */
+/* 손필연 대표님용 변경: 모바일 우측 상단 전화 아이콘 대신 1688-1963 번호 노출 */
+@media (max-width:1199px){
+  .xi-header-inner{grid-template-columns:44px minmax(0,1fr) auto !important;}
+  .xi-header-phone{
+    width:auto !important;
+    min-width:0;
+    height:36px !important;
+    padding:0 10px !important;
+    border-radius:50px !important;
+    gap:0 !important;
+  }
+  .xi-header-phone > svg{display:none !important;}
+  .xi-header-phone span{display:flex !important;align-items:center;}
+  .xi-header-phone .xi-header-phone-number{
+    display:block !important;
+    position:static !important;
+    width:auto !important;
+    height:auto !important;
+    margin:0 !important;
+    clip-path:none !important;
+    overflow:visible !important;
+    font-size:13px;
+    font-weight:650;
+    letter-spacing:-.03em;
+    color:#fff;
+    line-height:1;
+  }
+}
+@media (max-width:599px){
+  .xi-header-inner{grid-template-columns:36px minmax(0,1fr) auto !important;padding:0 8px;}
+  .xi-header-phone{height:34px !important;padding:0 8px !important;}
+  .xi-header-phone .xi-header-phone-number{font-size:12px;}
+}
+@media (max-width:359px){
+  .xi-header-phone .xi-header-phone-number{font-size:10px;letter-spacing:-.06em;}
+  .xi-header-phone{padding:0 4px !important;height:30px !important;}
+  .xi-header-inner{gap:2px !important;padding:0 4px !important;}
+}
+/* PC 우측 상단 번호는 기존 버튼 형태를 유지하고 숫자만 텍스트로 표시 */
+.xi-header-phone .xi-header-phone-number{
+  display:block;
+  font-size:21px;
+  font-weight:650;
+  letter-spacing:-.025em;
+  line-height:1;
+  color:#fff;
+}
+@media (min-width:1200px) and (max-width:1279px){
+  .xi-header-phone .xi-header-phone-number{font-size:18px;}
+}
+/* PC에서 카카오톡 상담 버튼만 제거. 방문예약 플로팅은 유지 */
+@media (min-width:1200px){
+  .sg-kakao{display:none !important;}
+}

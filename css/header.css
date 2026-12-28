@@ -1,0 +1,27 @@
+/* Shared logo dimensions and text-sized badge on the landing and every subpage. */
+.xi-header-inner{width:100%;max-width:1440px;height:100%;margin:auto;padding:0 32px;display:grid;grid-template-columns:auto minmax(0,1fr) 174px;gap:20px;align-items:center}
+.xi-brand{display:flex;align-items:center;justify-content:center;gap:8px;width:max-content;height:72px;max-width:none;flex:none;justify-self:start;overflow:visible;font-family:"Sangok UI",sans-serif}
+.xi-brand-logo{display:flex;align-items:center;justify-content:center;width:55px;height:30px;flex:0 0 55px}
+.xi-brand-logo img{display:block;width:55px;height:30px;max-width:none;max-height:none;object-fit:contain;flex:none;aspect-ratio:auto}
+
+
+.xi-brand,.xi-brand-logo,.xi-brand-logo img{transform:none!important;transition:none!important;animation:none!important}
+@media(min-width:1200px) and (max-width:1279px){.xi-header-inner{padding:0 24px;gap:14px;grid-template-columns:auto minmax(0,1fr) 154px}}
+@media(max-width:1199px){
+.xi-header-inner{grid-template-columns:44px minmax(0,1fr) 44px;padding:0 12px;gap:4px}
+.xi-brand{grid-column:2;grid-row:1;justify-self:center;width:max-content;height:56px;gap:6px}
+.xi-brand-logo{width:40px;height:25px;flex-basis:40px}.xi-brand-logo img{width:40px;height:25px}
+}
+@media(max-width:599px){.xi-header-inner{grid-template-columns:36px minmax(0,1fr) 36px;padding:0 10px}}
+@media(max-width:359px){.xi-brand{width:max-content;gap:4px}.xi-brand-logo{width:28px;flex-basis:28px}.xi-brand-logo img{width:28px;height:23px}}
+
+/* Project-name badge restored verbatim from v2, in its original cascade order. */
+.xi-brand-badge{--badge-pad:12px;display:block;width:calc(var(--xi-project-name-width) + var(--badge-pad) * 2);flex:none;padding:7px var(--badge-pad);border-radius:5px;background:var(--xi-blue);color:white;font-size:14px;font-weight:750;line-height:1.25;letter-spacing:-.035em;white-space:nowrap;text-align:center}@media(min-width:1200px) and (max-width:1279px){.xi-brand-badge{font-size:13px;--badge-pad:10px}}@media(max-width:1199px){.xi-brand-badge{font-size:11px;--badge-pad:10px;padding-top:6px;padding-bottom:6px;border-radius:5px}}@media(max-width:359px){.xi-brand-badge{--badge-pad:9px}}
+.xi-brand-badge{width:max-content;background:var(--xi-accent)}@media(max-width:1199px){.xi-brand-badge{font-size:12px;padding:7px 10px;line-height:1.25}}.xi-brand-badge{width:max-content;font-size:13px;padding:8px 11px}@media(min-width:1200px) and (max-width:1279px){.xi-brand-badge{font-size:11px;padding:8px}}@media(max-width:1199px){.xi-brand-badge{font-size:12px;padding:8px 10px}}@media(max-width:599px){.xi-brand-badge{font-size:10px;padding:7px 6px;letter-spacing:-.045em}}@media(max-width:359px){.xi-brand-badge{font-size:9px;padding:7px 4px}}@media(max-width:599px){.xi-brand-badge{font-size:12px}}@media(max-width:359px){.xi-brand-badge{font-size:11px}}.xi-brand-badge{width:177px;display:flex;align-items:center;justify-content:center;height:32px;padding:0 8px}@media(min-width:1200px) and (max-width:1279px){.xi-brand-badge{width:156px}}@media(max-width:1199px){.xi-brand-badge{width:172px;height:31px}}@media(max-width:599px){.xi-brand-badge{width:166px;height:30px;font-size:12px}}@media(max-width:359px){.xi-brand-badge{width:149px;font-size:11px}}.xi-brand-badge{width:max-content;padding-left:10px;padding-right:10px;white-space:nowrap;flex:none}.xi-brand-badge,.xi-brand-badge>span{transform:none!important;transition:none!important;animation:none!important}.xi-brand-badge>span{display:block;white-space:nowrap;font-size:inherit;line-height:inherit}@media(max-width:1199px){.xi-brand-badge{width:max-content;padding-left:8px;padding-right:8px}}@media(max-width:599px){.xi-brand-badge{font-size:11px}}@media(max-width:359px){.xi-brand-badge{font-size:10px}}
+@media(max-width:1199px){.xi-brand-badge{width:auto!important;font-size:clamp(9px,2.65vw,12px);padding:7px 6px}}
+
+/* Preserve v2 letter shapes and metrics without a per-document webfont swap. */
+.xi-header .xi-stable-text{display:block;max-width:none;flex:none;overflow:visible}
+.xi-header .xi-header-text-accessible{position:absolute;width:1px;height:1px;padding:0;margin:-1px;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.xi-header .xi-badge-narrow{display:none}
+@media(max-width:599px){.xi-header .xi-badge-wide{display:none}.xi-header .xi-badge-narrow{display:block}}

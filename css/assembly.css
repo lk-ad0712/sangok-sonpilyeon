@@ -1,0 +1,42 @@
+
+html{scroll-padding-top:72px}body{overflow-x:clip}
+#sg-mobile-main{padding:0;background:white;max-width:540px;margin:0 auto;font:400 16px/normal "Sangok UI",sans-serif;letter-spacing:normal;word-break:normal;overflow-wrap:normal}
+.mobile-section{position:relative;width:100%;scroll-margin-top:70px}
+
+.mobile-section img{vertical-align:baseline}
+
+
+
+
+
+
+
+
+
+
+@media(max-width:1199px){
+.xi-site{padding-bottom:calc(62px + env(safe-area-inset-bottom));--xi-header-height:56px}
+
+
+
+.xi-footer{padding-bottom:30px}
+}
+
+@media(prefers-reduced-motion:reduce){}
+
+.xi-subpage-scope .xi-form-shell iframe{min-height:100px;height:720px}
+
+/* Reset an interrupted intro atomically before replay; avoid old-state transitions. */
+#mobile-01 [data-intro-state="resetting"] *{transition:none!important;animation:none!important}
+#mobile-01 [data-intro-state="preparing"] .intro-cards,
+#mobile-01 [data-intro-state="preparing"] .subhead,
+#mobile-01 [data-intro-state="preparing"] .intro-project{visibility:hidden}
+
+/* One section entrance, separate from the mainflash and carousel transitions. */
+@media(max-width:1199px) and (prefers-reduced-motion:no-preference){
+.section-reveal-enabled .mobile-section:not(#mobile-01)>:first-child{opacity:0}
+.section-reveal-enabled .mobile-section.section-entered:not(#mobile-01)>:first-child{opacity:1;animation:sangok-section-enter 1.25s cubic-bezier(.33,0,.67,1) both}
+}
+@keyframes sangok-section-enter{from{opacity:0;translate:0 20px}to{opacity:1;translate:0 0}}
+.xi-site a[href],.xi-site button:not(:disabled),.xi-site [role="button"]{cursor:pointer}
+.xi-site button,.xi-site input,.xi-site select,.xi-site textarea{font-family:inherit}

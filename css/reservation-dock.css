@@ -1,0 +1,21 @@
+.bn-reservation-dock{display:none}
+/* Ported from doosan-site-fixed: the bar and form expand as one bottom dock. */
+@media(max-width:1199px){
+
+.bn-reservation-dock:not([hidden]){display:flex;position:fixed;left:0;right:0;bottom:0;z-index:47;flex-direction:column;max-width:540px;margin:0 auto;padding-bottom:env(safe-area-inset-bottom);background:#002f47;box-shadow:0 -5px 24px #001b3328;font-family:var(--xi-font)}
+.bn-dock-bar{display:flex;min-height:60px;flex:none}
+.bn-reservation-dock [data-open-dock]{display:flex;align-items:center;justify-content:center;gap:12px;box-sizing:border-box;width:100%;min-height:60px;margin:0;padding:14px 12px;border:0;border-radius:0;background:#002f47;color:#fff;cursor:pointer;font:800 clamp(16px,4.6vw,20px)/1.4 var(--xi-font);letter-spacing:-.025em;white-space:nowrap}
+.bn-dock-chevron{width:24px;height:24px;flex:none;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:transform .24s ease}
+.bn-reservation-dock.is-open .bn-dock-chevron{transform:rotate(180deg)}
+.bn-reservation-dock:not(.is-open) .bn-dock-label{animation:bn-reservation-text-flash 2s steps(1,end) infinite}
+.bn-dock-content{height:var(--bn-dock-panel-height,0px);min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:#fff;visibility:hidden;transition:height .24s ease,visibility 0s linear .24s}
+.bn-reservation-dock.is-open .bn-dock-content{visibility:visible;transition:height .24s ease,visibility 0s}
+.bn-dock-form{max-width:540px;margin:0 auto;padding:10px 12px 16px}
+.xi-site:has(.xi-hamburger[aria-expanded=true]) .bn-reservation-dock,.xi-site:has(dialog[open]) .bn-reservation-dock{visibility:hidden;pointer-events:none}
+}
+@media(max-width:359px){}
+@keyframes bn-reservation-text-flash{0%,100%{color:#fff}50%{color:#ffe484}}
+@media(prefers-reduced-motion:reduce){.bn-dock-label{animation:none!important}.bn-dock-content,.bn-reservation-dock.is-open .bn-dock-content,.bn-dock-chevron{transition:none}}
+
+.bn-dock-form iframe{display:block;width:100%;border:0;background:#fff;min-height:100px}
+@media(max-width:1199px){.xi-site{padding-bottom:calc(60px + env(safe-area-inset-bottom))}.bn-reservation-dock{padding-bottom:env(safe-area-inset-bottom)}.bn-reservation-dock .bn-dock-form{padding:10px 12px 16px}}
