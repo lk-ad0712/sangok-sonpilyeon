@@ -1,1 +1,1 @@
-window.XI_SITE_CONFIG={"project": "산곡역 자이힐스테이트＆하늘채", "phoneDisplay": "1688-1963", "phoneHref": "tel:16881963", "reservationUrl": "https://1792990087147428.dbcart.net/", "domain": "https://xn--220bz6vo4flis21chnh.kr", "landingId": "1792990087147428", "gtmId": "", "kakaoUrl": ""};
+window.XI_SITE_CONFIG={"project": "산곡역 자이힐스테이트＆하늘채", "phoneDisplay": "1688-1963", "phoneHref": "tel:16881963", "reservationUrl": "https://1791870546146697.dbcart.net/", "domain": "https://xn--220bz6vo4flis21chnh.kr", "landingId": "1791870546146697", "gtmId": "", "kakaoUrl": ""};

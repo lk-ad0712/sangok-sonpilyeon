@@ -1,5 +1,5 @@
 (()=>{'use strict';if(window.__SANGOK_INTAKE__)return;window.__SANGOK_INTAKE__=true;
-const origin='https://1792990087147428.dbcart.net',landing='1792990087147428';
+const origin='https://1791870546146697.dbcart.net',landing='1791870546146697';
 window.dataLayer=window.dataLayer||[];
 const emit=(event,data={})=>window.dataLayer.push({event,landing_id:landing,...data});window.sangokTrack=emit;
 const seen=new Set();try{JSON.parse(sessionStorage.getItem('sangok-leads')||'[]').forEach(id=>seen.add(id))}catch(_){}
