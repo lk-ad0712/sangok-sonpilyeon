@@ -1,6 +1,6 @@
 /* Shared logo dimensions and text-sized badge on the landing and every subpage. */
 .xi-header-inner{width:100%;max-width:1440px;height:100%;margin:auto;padding:0 32px;display:grid;grid-template-columns:auto minmax(0,1fr) 174px;gap:20px;align-items:center}
-.xi-brand{display:flex;align-items:center;justify-content:center;gap:8px;width:max-content;height:72px;max-width:none;flex:none;justify-self:start;overflow:visible;font-family:"Sangok UI",sans-serif}
+.xi-brand{display:flex;align-items:center;justify-content:center;gap:8px;width:max-content;height:72px;max-width:none;flex:none;justify-self:start;overflow:visible;font-family:"Sangok UI","PretendardFull",sans-serif}
 .xi-brand-logo{display:flex;align-items:center;justify-content:center;width:55px;height:30px;flex:0 0 55px}
 .xi-brand-logo img{display:block;width:55px;height:30px;max-width:none;max-height:none;object-fit:contain;flex:none;aspect-ratio:auto}
 

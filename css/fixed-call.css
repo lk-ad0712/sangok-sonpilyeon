@@ -1,4 +1,4 @@
-/* 모바일 메인 하단 고정 전화 상담 띠 */
+/* 모바일 하단 고정 전화 상담 띠 */
 .sg-fixed-call{display:none}
 @media(max-width:1199px){
 .sg-fixed-call{display:block;position:fixed;left:0;right:0;bottom:0;z-index:47;width:100%;max-width:540px;margin:0 auto;padding-bottom:env(safe-area-inset-bottom);background:#002f47;box-shadow:0 -5px 24px #001b3328;container-type:inline-size;font-family:"PretendardFull","Malgun Gothic",sans-serif;line-height:normal;letter-spacing:normal;box-sizing:border-box}
@@ -8,8 +8,8 @@
 .xi-site .sg-fixed-call .pb strong{font-size:9.7cqw;font-weight:900;letter-spacing:-.045em;line-height:1.15;color:#ffe784;font-variant-numeric:tabular-nums}
 .xi-site .sg-fixed-call a.pb:focus-visible{outline:3px solid #ffe889;outline-offset:-3px}
 .xi-site:has(.xi-hamburger[aria-expanded=true]) .sg-fixed-call,.xi-site:has(dialog[open]) .sg-fixed-call{visibility:hidden;pointer-events:none}
-.xi-site[data-page="home"]{padding-bottom:calc(14vw + 8px + env(safe-area-inset-bottom))}
+.xi-site{padding-bottom:calc(14vw + 8px + env(safe-area-inset-bottom))}
 }
 @media(min-width:540px) and (max-width:1199px){
-.xi-site[data-page="home"]{padding-bottom:calc(83.6px + env(safe-area-inset-bottom))}
+.xi-site{padding-bottom:calc(83.6px + env(safe-area-inset-bottom))}
 }

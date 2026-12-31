@@ -1,6 +1,6 @@
 
 html{scroll-padding-top:72px}body{overflow-x:clip}
-#sg-mobile-main{padding:0;background:white;max-width:540px;margin:0 auto;font:400 16px/normal "Sangok UI",sans-serif;letter-spacing:normal;word-break:normal;overflow-wrap:normal}
+#sg-mobile-main{padding:0;background:white;max-width:540px;margin:0 auto;font:400 16px/normal "Sangok UI","PretendardFull",sans-serif;letter-spacing:normal;word-break:normal;overflow-wrap:normal}
 .mobile-section{position:relative;width:100%;scroll-margin-top:70px}
 
 .mobile-section img{vertical-align:baseline}

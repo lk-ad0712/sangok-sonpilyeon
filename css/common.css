@@ -1,3 +1,4 @@
+@font-face{font-family:"PretendardFull";src:url("../assets/fonts/PretendardVariable.woff2") format("woff2");font-weight:45 930;font-style:normal;font-display:swap}
 @font-face{font-family:"Sangok UI";src:url('../assets/fonts/sangok-ui.woff2') format("woff2");font-weight:100 900;font-display:block}
 
 
@@ -12,7 +13,7 @@ html{scrollbar-gutter:stable;-webkit-text-size-adjust:100%;text-size-adjust:100%
    and letter-spacing -.035em, then update --xi-project-name-width (em).
    Never reuse a fixed pixel badge width across different project names.
    Reserving that measured width prevents the box from shifting on font load. */
-.xi-site{--xi-font:"Sangok UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--xi-blue:#002f47;--xi-ink:#29292b;--xi-accent:#002f47;--xi-paper:#f7f7f7;--xi-line:#e3e3e3;--xi-content-max:1240px;--xi-gutter:40px;--xi-header-height:80px;margin:0;background:#fff;color:var(--xi-ink);font:400 16px/1.75 var(--xi-font);letter-spacing:-.025em;word-break:keep-all;overflow-wrap:break-word}
+.xi-site{--xi-font:"Sangok UI","PretendardFull","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--xi-blue:#002f47;--xi-ink:#29292b;--xi-accent:#002f47;--xi-paper:#f7f7f7;--xi-line:#e3e3e3;--xi-content-max:1240px;--xi-gutter:40px;--xi-header-height:80px;margin:0;background:#fff;color:var(--xi-ink);font:400 16px/1.75 var(--xi-font);letter-spacing:-.025em;word-break:keep-all;overflow-wrap:break-word}
 .xi-site *{box-sizing:border-box}.xi-site [hidden]{display:none!important}.xi-site a{color:inherit;text-decoration:none}.xi-site button{font:inherit;cursor:pointer}.xi-site button,.xi-site a{-webkit-tap-highlight-color:transparent}.xi-site button:focus-visible,.xi-site a:focus-visible,.xi-site [tabindex]:focus-visible{outline:3px solid #d19c35;outline-offset:4px}.xi-site img{max-width:100%;vertical-align:middle}.xi-site p,.xi-site h1,.xi-site h2,.xi-site h3,.xi-site h4{margin-top:0}.xi-container{width:100%;max-width:var(--xi-content-max);margin:auto;padding:0 var(--xi-gutter)}
 .xi-header{position:sticky;top:0;z-index:45;height:var(--xi-header-height);background:#fff;border-bottom:1px solid var(--xi-line)}
 
